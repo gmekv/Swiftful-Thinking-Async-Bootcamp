@@ -11,7 +11,7 @@ import SwiftUI
 struct Swiftful_Thinking_ConcurrencyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GlobalActorBootcamp()
         }
     }
 }
